@@ -1,0 +1,19 @@
+{
+  "name": "bfhl-api",
+  "version": "1.0.0",
+  "description": "POST /bfhl API — classifies input array and returns user info, numbers, alphabets, special characters, sum, and concatenated string.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "helmet": "^7.0.0",
+    "morgan": "^1.10.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
